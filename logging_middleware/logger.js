@@ -1,5 +1,5 @@
 const LOG_API_URL =
-  process.env.LOG_API_URL || "http://20.244.56.213/evaluation-service/logs";
+  process.env.LOG_API_URL || "http://4.224.186.213/evaluation-service/logs";
 const ACCESS_TOKEN = process.env.LOG_ACCESS_TOKEN;
 
 const ALLOWED = {

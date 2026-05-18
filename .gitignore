@@ -1,0 +1,10 @@
+node_modules/
+vehicle_scheduling/.env
+npm-debug.log*
+yarn-error.log*
+dist/
+coverage/
+*.log
+.idea/
+.vscode/
+.DS_Store
